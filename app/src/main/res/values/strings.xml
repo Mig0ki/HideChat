@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">HideChat</string>
+    <string name="create_user_error">Username must contain at least 2 characters</string>
+    <string name="not_found_user">User not found!</string>
+    <string name="delete_room_info">If you leave your own room, it will be deleted!</string>
+    <string name="leaving_room">Leaving the room</string>
+    <string name="leaving_room_info">Are you sure?</string>
+    <string name="confirm">YES</string>
+    <string name="deny">NO</string>
+    <string name="no_wifi">Wi-Fi Direct is not enabled</string>
+</resources>
